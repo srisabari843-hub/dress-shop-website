@@ -1,0 +1,82 @@
+.login-box{
+   font-family: 'Poppins',sans-serif;
+   background-image:url("IMages2/tempn.png");
+   background-image:center;
+   background-size:cover;
+   background-repeat:no-repeat;
+   display:flex;
+   align-items:center;
+   justify-content:center;
+   height:580px;
+   padding:0;
+   margin:0;
+  
+}
+
+.whole{
+opacity:0.9;
+border:2px solid black;
+width:400px;
+height:400px;
+background-color:rgb(172, 172, 228);
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding-bottom:160px;
+box-sizing:border-box;
+border-radius:40px;
+box-shadow:-3px -3px 10px black,3px 3px  10px white;
+}
+
+.login-box h2{
+    color:rgb(129, 46, 46);
+    font-size:28px;
+    
+}
+.login-box p{
+    font-size:20px;
+}
+
+.whole div{
+    border:none;
+    outline:none;
+    margin-top:30px;
+    padding-left:20px;
+    margin-bottom:25px;
+    align-items:center;
+    border-radius:30px;
+    border:1px solid black;
+    display:flex;
+    justify-content:space-between;
+    background-color:rgb(192, 215, 235);
+}
+
+.whole div input{
+flex:1;
+border:None;
+outline:None;
+background:transparent;
+padding:10px;
+}
+
+.whole div button{
+    border:None;
+    outline:None;
+    padding:16px 40px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#dad6d6;
+    background:3ff5945;
+    width:10px;
+    border-radius:40px;
+    height:35px;
+    cursor:pointer;
+    font-size:16px;
+    background-color:red;
+}
+
+
+
+sdgdfgdfgdfg
