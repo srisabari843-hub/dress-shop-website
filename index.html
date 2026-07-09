@@ -7,16 +7,108 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body class="login-box">
-    <div class="whole">
-    <h2>Welcome to Fresh Fashion</h2>
-    <p>Enter your name to continue</p>
-    <div>
-    <input  placeholder="Enter your Name">
-    <button>Enter</button>
+<body>
 
+    <div id="welomeOverlay" class="overlay">
+      <div class="welcome-box">
+        <h1>We come to Fresh Fashion</h1>
+        <p>Enter your name to continue</p>
+        <div class="name-input-row">
+          <input type="text" id="nameInput"placeholder="Your name">
+          <button id="enterBtn">Enter</button>
+        </div>
+      </div>
+    </div>   
+      
+
+    <div id="siteContent" class="site-content hidden">
+          <header class="navbar">
+            <div class="logo">Fresh Fashion</div>
+            <nav>
+                <a href="#home">Home</a>
+                <a href="#shop">Shop</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <div class="nav-icons">
+                <span id="greetUser"></span>
+                <span class="cart-icons">🛒<span id="cartCount">0</span></span>
+            </div>
+          </header>                               
+
+
+          <section id="home" class="hero">
+            <div class="hero-text">
+                <h1>Flash<br>Sale</h1>
+                 <p>Up to50% off on new arrivals</p>
+                 <button class="shop-btn">Shop Now</button>
+            </div>
+            <div class="hero-image"></div>
+          </section>
+                   
+                      
+          <section id="shop" class="products">
+            <h2>New Arrivals</h2>
+            <div class="product-grid">
+
+
+                <div class="product-card">
+                    <div class="product-img">
+                    </div>
+                    <h3>Floral Summer Dress</h3>
+                    <p class="price">$29.99</p>
+                    <button class="add-cart-btn">Add to Cart</button>
+                </div>
+
+                <div class="product-card">
+                  <div class="product-img"></div>
+                  <h3>Denim Jack Dress</h3>
+                  <p class="price">$34.99</p>
+                  <button class="add-cart-btn">Add to Cart</button>
+                </div>
+                 
+                <div class="product-card">
+                    <div class="product-img"></div>
+                        <h3>Evening Gown</h3>
+                        <p class="price">$49.99</p>
+                        <button class="add-cart-btn">Add to Cart</button>
+                </div> 
+
+              <div class="product-card">
+                <div class="product-img"></div>
+                <h3>Casual Wrap Dress</h3>
+                <p class="price">$24.99</p>
+                <button class="add-cart-btn">Add to Carts</button>
+                </div>
+               
+
+              <div class="product-card">
+                <div class="product-img"></div>
+                <h3>Boho Maxi Dress</h3>
+                <p class="price">$39.99</p>
+                <button class="add-cart-btn">Add to Cart</button>
+              </div>
+
+
+               <div class="product-card">
+                <div class="product-img"></div>
+                <h3>Office Wear Dress</h3>
+                <p class="price">$27.99</p>
+                <button class="add-cart-btn">Add to Cart</button>
+               </div>
+            </div>
+          </section>
+
+          <section id="about" class="about">
+            <h2>About Fresh Fashiion</h2>
+            <p>we bring you the latest trends in women's fashion,curated with love and delivered with care.</p>
+          </section>
+
+          <footer id="contact" class="footer">
+            <p>&copy : 2026 Fresh Fashion.All rights reserved.</p>
+          </footer>
     </div>
-    </div>
-</body>
-</html>
+    <script src="script.js"></script>          
+</body>                                 
+</html>                  
 
