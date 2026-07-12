@@ -2,29 +2,30 @@
     box-sizing:border-box;
 }
 
+.hidden{
+    display:none !important;
+}
+
+/*   */
 body{
     font-family:'poppins',sans-serif;
     margin:0;
     padding:0;
 }
 
-.hidden{
-    display:none !important;
-}  
 
-
+/*   */
 .login-box{
-    background-image:url(Images2/tempn.png);
-    background-position:center;
-    background-size:cover;
-    background-repeat:no-repeat;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    height:580px;
-    padding:0;
-    margin:0;
+  background:linear-gradient(135deg,#3a3a45,#55556b);
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  height:580px;
+  margin:0;
 }
+
 
 
 
@@ -53,48 +54,46 @@ body{
     font-size:20px;
 }
 
-.whole div{
-    border:none;
-    outline:none;
-    margin-top:30px;
-    padding-left:20px;
-    margin-bottom:25px;
-    align-items:center;
-    border-radius:30px;
+.whole .input-row{
     border:1px solid black;
+    border-radius:30px;
     display:flex;
     justify-content:space-between;
+    align-items:center;
     background-color:rgba(192,215,235);
-    display:flex;
-    justify-content:space-between;
-    background-color:rgba(192,215,235);
+    margin-top:20px;
+    padding-top:20px;
+    padding-left:20px;
+    width:100%;
+
 }
 
-.whole div input {
+.whole .input-row input {
     flex:1;
     border:none;
     outline:none;
     background:transparent;
     padding:10px;
+    font-size:15px;
 }
 
 
-.whole div button{
+.whole .input-row button{
     border:none;
     outline:none;
-    padding:16px 40px;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    color:#dad6d6;
-    width:10px;
+    padding:12px 40px;
+    color:#fff;
     border-radius:40px;
-    height:35px;
     cursor:pointer;
     font-size:16px;
+    font-weight:bold;
     background-color:red;
+    margin:3px;
 }
 
+.whole .input-row button:hover {background-color:#c92920;}
+
+.error-msg {color:#b3261e;font-size:13px;margin-top:8px;min-height:16px;}
 
 
 .navbar{
@@ -104,6 +103,11 @@ body{
     padding:18px 40px;
     background:#1f1f26;
     color:#fff;
+    flex-wrap:wrap;
+    gap:12px;
+    position:sticky;
+    top:0;
+    z-index:50;
 }
 
 .logo{
@@ -123,11 +127,42 @@ font-size:15px;
     color:#e8342a;
 }
 
+.search-box{
+    display:flex;
+    align-items:center;
+    background:#2c2c35;
+    border-radius:20px;
+    padding:6px 14px;
+}
+
+.search-box input {
+    background:transparent;
+    border:none;
+    outline:none;
+    color:#fff;
+    padding:4px 6px;
+    font-size:14px;
+    width:140px;
+}
+
+.search-box input::placeholder {color:#999;}
+
+
 .nav-icons{
     display:flex;
     align-items:center;
     gap:15px;
     font-size:14px;
+}
+
+.cart-icons, .wishlist-icon {cursor:pointer;position:relative ;}
+
+#cartCount,#wishlistCount{
+    background:#e8342a;
+    border-radius:50%;
+    padding:1px 6px;
+    font-size:12px;
+    margin-left:4px;
 }
 
 .hero {
@@ -138,6 +173,8 @@ font-size:15px;
     background:#333333;
     color:#ffff;
     min-height:400px;
+    flex-wrap:360px;
+    gap:30px;
 }
 
 .hero-text h1{
@@ -168,10 +205,52 @@ cursor:pointer;
 .hero-image{
     width:350px;
     height:350px;
-    background:#444450;
+    background-image:url('IMages2/herp.png');
+    background-color:white;
+    background-repeat:no-repeat;
+    background-position:center;
+    border:1px solid black;
     border-radius:12px;
 
 }
+
+
+.filter-bar{
+    display:flex;
+    gap:10px;
+    align-items:center;
+    justify-content:center;
+    flex-wrap:wrap;
+    padding:30px 20px 0;
+    background:#fff;
+
+}
+
+.filter-btn{
+    border:1px solid #ccc;
+    background:#fff;
+    padding:8px 18px;
+    border-radius:20px;
+    cursor:pointer;
+    font-size:14px;
+    color:#333;
+    transition:0.2s;
+}
+
+.filter-btn:hover {border-color:#e8342a;color:#e8342a;}
+.filter-btn.active{background:#e8342a;color:#fff;border-color:#e8342a;}
+
+
+.sort-select{
+    border:1px solid #ccc;
+    border-radius:20px;
+    padding:8px 16px;
+    font-size:14px;
+    color:#333;
+    background:#fff;
+    cursor:pointer;
+}
+
 
 .products {
    padding:60px 40px;
@@ -198,40 +277,97 @@ cursor:pointer;
     text-align:left;
     box-shadow:0 4px 12px rgba(0,0,0,0.06);
     transition:transform 0.2s;
+    position:relative;
 }
+
+.product-card:hover {transform:translateY(-5px);}
 
 .product-img{
     width:100%;
     height:260px;
     background:#e0e0e0;
+    background-size:contain;
+    background-position:no-repeat;
+    border:1px solid black;
     border-radius:8px;
     margin-bottom:12px;
 }
 
-.product-card h3{
-    font-size:16px;
-    margin-bottom:6px;
-    color:#333;
+
+ 
+.img-floral{
+    background-image:url('IMages2/floral.png');
 }
 
-.price{
+.img-denim{
+    background-image:url('IMages2/Denim.png');
+}
+
+.img-gown{
+    background-image:url('IMages2/Gown.png');
+}
+
+.img-casual{
+    background-image:url('IMages2/casual.png');
+}
+
+.img-boho{
+    background-image:url('IMages2/boho.jpg')
+}
+.img-office{
+    background-image:url('IMages2/office.jpg');
+}
+
+.product-cart h3{font-size:16px;margin-bottom:6px;color:#333;} 
+.price {color:#e8342a;font-weight:bold;margin-bottom:10px;}
+
+
+.wishlist-heart{
+    position:absolute;
+    top:24px;
+    right:24px;
+    background:rgba(255,255,255,0.85);
+    border:none;
+    border-radius:50%;
+    width:32px;
+    height:32px;
+    font-size:16px;
+    cursor:pointer;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+
+.wishlist-heart.active{
     color:#e8342a;
-    font-weight:bold;
-    margin-bottom:10px;
 }
 
 .add-cart-btn{
-    width:100%;
+    width: 100%;
     background:#222;
     color:#fff;
-    border:10px;
+    border:none;
     padding:10px;
     border-radius:6px;
     cursor:pointer;
 }
 
-.add-cart-btn:hover{
-    background:#e8342a;
+.add-cart-btn {background:#e8342a;}
+
+.no-result {grid-column:1/-1;color:#888;padding:40px 0;}
+
+
+.about {padding:60px 40px;
+background:#f2f2f2;
+text-align:center;
+
+}
+
+.about{
+    padding:60px 40px;
+    background:#f2f2f2;
+    text-align:center;
 }
 
 .about h2{
@@ -241,54 +377,77 @@ cursor:pointer;
 .about p{
     max-width:600px;
     margin:0 auto;
-    color:#555;
+    color:#555
 }
 
-.footer{
-    background:#1f1f26;
-    color:#ccc;
+.newsletter{
+    background:#33333d;
+    color:#fff;
     text-align:center;
-    padding:20px;
+    padding:50px 20px;
 }
 
-.product-img{
-    width:100%;
-    height:400px;
-    background-size:contain;
-    background-repeat:no-repeat;
-    background-position:center;
-    background-color:white;
-    border:1px solid black;
-}
-.product-grid .product-card:nth-child(1) .product-img{
-    background-image:url('IMages2/floral.png');
-
+.newsletter-form input {
+    padding:12px 18px;
+    border-radius:30px;
+    border:none;
+    outline:none;
+    width:260px;
+    font-size:14px;
 }
 
-.product-grid .product-card:nth-child(2) .product-img{
-    background-image:url('IMages2/Denim.png');
+.newsletter-form button{
+    background:#e8342a;
+    color:#fff;
+    border:none;
+    padding:12px 26px;
+    border-radius:30px;
+    cursor:pointer;
+    font-size:14px;
 }
 
-.product-grid .product-card:nth-child(3) .product-img{
-    background-image:url('IMages2/Gown.png');
+.newsletter-form button:hover{background:#c92920;}
+
+.newsletter-msg {margin-top:12px;font-size:13px;color:#a8e0a8;
+min-height:16px;}
+
+.footer{background:#1f1f26;color:#ccc;text-align:center;padding:20px;}
+
+.resetbtn:hover{background:#222;}
+
+.cart-overlay {position:fixed;
+inset:0;
+background:rgba(0,0,0,0.4);
+z-index:200;
+display:none;
 }
 
-.product-grid .product-card:nth-child(4) .product-img{
-    background-image:url('IMages2/casual.png');
+.cart-overlay.open {display:block;}
+
+.cart-drawer{
+    position:fixed;
+    top:0;
+    right:-400px;
+    width:360px;
+    height:100%;
+    background:#fff;
+    z-index:201;
+    box-shadow:-4px 0 20px rgba(0,0,0,0.2);
+    display:flex;
+    flex-direction:column;
+    transition:right 0.3s ease;
 }
 
-.product-grid .product-card:nth-child(5) .product-img{
-    background-image:url('IMages2/boho.jpg')
-}
-.product-grid .product-card:nth-child(6) .product-img{
-    background-image:url('IMages2/office.jpg');
+.cart-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px ;
+    border-bottom:1px solid #eee;
 }
 
-.hero-image{
-    background-image:url(Images2/hero.png);
-    background-color:white;
-    background-size:contain;
-    background-repeat:no-repeat;
-    background-position:center;
-    border:1px solid black;
+.cart-header{
+    display:flex;
+    
+
 }

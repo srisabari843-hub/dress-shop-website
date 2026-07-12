@@ -11,10 +11,11 @@
       <div class="whole">
         <h2>Welcome to Fresh Fashion</h2>
         <p>Enter your name to continue</p>
-        <div>
-          <input placeholder="Enter Your Name">
-          <button>Enter</button>
+        <div class="input-row">
+          <input id="nameInput" placeholder="Enter Your Name">
+          <button id="enterBtn">Enter</button>
         </div>
+        <div class="error-msg" id="loginError"></div>
       </div>  
                
 
@@ -27,12 +28,17 @@
                 <a href="#about">About</a>
                 <a href="#contact">Contact</a>
             </nav>
+            <div class="search-box">
+              <input id="searchInput" placeholder="Search dresses...">
+            </div>
+
             <div class="nav-icons">
                 <span id="greetUser"></span>
-                <span class="cart-icon"> 🛒 <span id="cartCount">0</span></span>
+                <span class="wishlist-icon" id="wishlistToggl">♡<span id="wishlistCount">0</span></span>
+                <span class="cart-icon" id="cartToggle"> 🛒 <span id="cartCount">0</span></span>
             </div>
           </header>                               
-
+                           
 
           <section id="home" class="hero">
             <div class="hero-text">
@@ -41,72 +47,89 @@
                  <button class="shop-btn">Shop Now</button>
             </div>
             <div class="hero-image"></div>
-          </section>
-                   
+          </section> 
+
+          <div class="filter-bar" id="filterBar">
+            <button class="filter-btn active" data-cat="all">All</button>
+            <button class="filter-btn" data-cat="casual">Casual</button>
+            <button class="filter-btn" data-cat="formal">Formal</button>
+            <button class="filter-btn" data-cat="summer">Summer</button>
+              <select class="filter-box" data-cat="sortSelect">
+                <option value="default">sort: Featured</option>
+                <option value="low-high">Price: Low to High</option>
+                <option value="high-low">Price:High to Low</option>
+                <option value="name">Name: A-Z</option> 
+              </select>
+          </div>
+
+                    
                       
           <section id="shop" class="products">
             <h2>New Arrivals</h2>
-            <div class="product-grid">
+            <div class="product-grid" id="productGrid"></div>
+            </section>
+
+            <section id="about" class="about">
+              <h2>About Fresh Fashion</h2>
+              <p>We Bring you the latest trends in women's fashion,curated with love and delivered with care</p>
+            </section>
+
+            <section class="newsletter">
+              <h2>Stay in the loop</h2>
+              <p>Get first access to new arrivals and exclusive discount.</p>
+              <form class="newsletter-form" id="newsletterForm">
+                <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+                <button type="submit">Subscribe</button>
+              </form>
+              <div class="newsletter-msg" id="newsletterMsg"></div>
+            </sectipn>
 
 
-                <div class="product-card">
-                    <div class="product-img">
-                    </div>
-                    <h3>Floral Summer Dress</h3>
-                    <p class="price">$29.99</p>
-                    <button class="add-cart-btn">Add to Cart</button>
-                </div>
-                
-                <div class="product-card">        
-                  <div class="product-img"></div>
-                  <h3>Denim Jacket Dress</h3>
-                  <p class="price">$34.99</p>
-                  <button class="add-cart-btn">Add to Cart</button>
-                </div>
-
-                 
-                <div class="product-card">
-                    <div class="product-img"></div>
-                        <h3>Evening Gown</h3>
-                        <p class="price">$49.99</p>
-                        <button class="add-cart-btn">Add to Cart</button>
-                </div> 
-
-              <div class="product-card">
-                <div class="product-img"></div>
-                <h3>Casual Wrap Dress</h3>
-                <p class="price">$24.99</p>
-                <button class="add-cart-btn">Add to Cart</button>
-                </div>
-               
-
-              <div class="product-card">
-                <div class="product-img"></div>
-                <h3>Boho Maxi Dress</h3>
-                <p class="price">$39.99</p>
-                <button class="add-cart-btn">Add to Cart</button>
-              </div>
-
-
-               <div class="product-card">
-                <div class="product-img"></div>
-                <h3>Office Wear Dress</h3>
-                <p class="price">$27.99</p>
-                <button class="add-cart-btn">Add to Cart</button>
-               </div>
+            <footer id="contact" class="footer">
+              <p>&copy; 2026 Fresh Fashion.All rights reserved.</p>
+            </footer>
             </div>
-          </section>
 
-          <section id="about" class="about">
-            <h2>About Fresh Fashion</h2>
-            <p>We bring you the latest trends in women's fashion, curated with love and delivered with care.</p>
-          </section>
+            <div style="text-align:center;padding-bottom:30px;">
+              <button class="resetbtn" id="resetBtn">Reset</button>
+             </div>
+            </div>
 
-          <footer id="contact" class="footer">
-            <p>&copy; 2026 Fresh Fashion.All rights reserved.</p>
-          </footer>
-    </div>
-    <script src="script.js"></script>          
+
+
+            <div class="cart-overlay" id="cartOverlay"></div>
+            <div class="cart-drawer" id="cartDrawer">
+              <div class="cart-header">
+                <h3>Your Cart</h3>
+                <button class="close-cart" id="closeCart">&times;</button>
+              </div>
+              <div class="cart-items" id="cartItems"></div>
+              <div class="cart-footer">
+                <div class="cart-total"><span>Total</span><span id="cartTotal">$0.00</span></div>
+                <button class="checkout-btn" id="checkoutBtn">CheckOut</button>
+              </div>
+            </div>
+
+            <div class="wishlist-drawer" id="wishlistDrawer">
+              <div class="cart-header">
+                <h3>Wishlight</h3>
+                <button class="close-cart" id="closeWishlist">&times;</button>
+              </div>
+              <div class="wishlist-items" id="wishlistItems"></div>
+            </div>
+
+             
+            <div class="confirm-overlay" id="confirmOverlay">
+              <div class="confirm-box">
+                <div class="checkmark">✓</div>
+                <h3>Order Placed!</h3>
+                <p id="confirmMsg">Thanks for shopping with fresh fashion. </p>
+                <button id="confirmClose">Continue Shopping</button>
+              </div>
+            </div>
+
+    <script src="script.js"></script>   
+
 </body>                                 
-</html>                  
+</html>                            
 
