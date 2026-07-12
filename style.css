@@ -16,7 +16,7 @@ body{
 
 /*   */
 .login-box{
-  background:linear-gradient(135deg,#3a3a45,#55556b);
+  background-image:url('IMages2/tempn.png');
   background-size:cover;
   background-position:center;
   display:flex;
@@ -32,21 +32,21 @@ body{
 .whole{
     opacity:0.9;
     border:2px solid black;
-    width:400px;
-    height:400px;
-    background-color:rgba(172,172,228);
+    width:550px;
+    background-color:rgb(172,172,228);
     display:flex;
     flex-direction:column;
     justify-content:center;
     align-items:center;
-    padding-bottom:160px;
+    height:500px;
+    padding:40px 30px;
     box-sizing:border-box;
     border-radius:40px;
     box-shadow:-3px -3px 10px black, 3px 3px 10px white;
 }
 
 .login-box h2{
-    color:rgba(129,46,46);
+    color:rgba(129,46,46,alpha);
     font-size:28px;
 }
 
@@ -58,13 +58,12 @@ body{
     border:1px solid black;
     border-radius:30px;
     display:flex;
-    justify-content:space-between;
-    align-items:center;
-    background-color:rgba(192,215,235);
+    align-items:stretch;
+    background-color:rgb(192,215,235);
     margin-top:20px;
-    padding-top:20px;
     padding-left:20px;
     width:100%;
+    overflow: hidden;
 
 }
 
@@ -73,22 +72,24 @@ body{
     border:none;
     outline:none;
     background:transparent;
-    padding:10px;
+    padding:10px 0;
     font-size:15px;
+    text-align: center;
 }
 
 
 .whole .input-row button{
     border:none;
     outline:none;
-    padding:12px 40px;
+    padding:0 30px;
     color:#fff;
-    border-radius:40px;
+    border-radius:30px;
     cursor:pointer;
-    font-size:16px;
+    font-size:15px;
     font-weight:bold;
     background-color:red;
-    margin:3px;
+    white-space:nowrap;
+    align-self:stretch;
 }
 
 .whole .input-row button:hover {background-color:#c92920;}
@@ -173,7 +174,7 @@ font-size:15px;
     background:#333333;
     color:#ffff;
     min-height:400px;
-    flex-wrap:360px;
+    flex-wrap:wrap;
     gap:30px;
 }
 
@@ -205,7 +206,7 @@ cursor:pointer;
 .hero-image{
     width:350px;
     height:350px;
-    background-image:url('IMages2/herp.png');
+    background-image:url('IMages2/hero.png');
     background-color:white;
     background-repeat:no-repeat;
     background-position:center;
@@ -287,7 +288,8 @@ cursor:pointer;
     height:260px;
     background:#e0e0e0;
     background-size:contain;
-    background-position:no-repeat;
+    background-repeat:no-repeat;
+    background-position:center;
     border:1px solid black;
     border-radius:8px;
     margin-bottom:12px;
@@ -318,7 +320,7 @@ cursor:pointer;
     background-image:url('IMages2/office.jpg');
 }
 
-.product-cart h3{font-size:16px;margin-bottom:6px;color:#333;} 
+.product-card h3{font-size:16px;margin-bottom:6px;color:#333;} 
 .price {color:#e8342a;font-weight:bold;margin-bottom:10px;}
 
 
@@ -353,7 +355,7 @@ cursor:pointer;
     cursor:pointer;
 }
 
-.add-cart-btn {background:#e8342a;}
+.add-cart-btn:hover {background:#e8342a;}
 
 .no-result {grid-column:1/-1;color:#888;padding:40px 0;}
 
@@ -438,6 +440,8 @@ display:none;
     transition:right 0.3s ease;
 }
 
+.cart-drawer.open{right:0;}
+
 .cart-header{
     display:flex;
     justify-content:space-between;
@@ -446,8 +450,174 @@ display:none;
     border-bottom:1px solid #eee;
 }
 
-.cart-header{
+
+.cart-drawer.open {right:0;}
+
+.close-cart{
+    background:none;
+    border:none;
+    font-size:22px;
+    cursor:pointer;
+}
+
+.cart-items {
+    flex:1;overflow-y:auto;padding:10px 20px;
+}
+
+.cart-item {
     display:flex;
-    
+    align-items:center;
+    gap:12px;
+    padding:12px 0;
+    border-bottom:1px solid #f0f0f0;
+}
+
+.cart-item-swatch {width:50px;
+                    height:50px;
+                    border-radius:8px;
+                    flex-shrink:0;
+                    background-size:contain;
+                    background-repeat:no-repeat;
+                    background-position:center;
+                    background-color:white;
+                    border:1px solid #ddd;
+                     }
+
+.cart-item-info {flex:1;}
+.cart-item-info h4 {
+    margin :0 0 4px;
+    font-size:14px;
+}
+
+.cart-item-info .price {font-size:13px;}
+
+.qty-controls {
+    display:flex;
+    align-items:center;
+    gap:8px;
+    margin-top:6px;
+}
+
+.qty-controls button {
+    width:22px ;
+    height:22px;
+     border-radius: 50%;
+     border:1px solid white;
+     background:#fff;
+     cursor:pointer;
+     font-size:13px;
+     line-height:1;
+}
+
+.remove-item { background:none;
+ border:none;
+color:#999;
+cursor:pointer;
+font-size:13px;
+}
+.remove-item:hover {color:#e8342a;}
+.cart-empty {text-align:center;
+    color:#999;
+    padding:40px 0;
+}
+
+.cart-footer {
+    padding:20px;
+    border-top:1px solid white;
+}
+.cart-total {
+    display:flex;
+    justify-content:space-between;
+    font-weight:bold;
+    margin-bottom:14px;
+}
+
+.checkout-btn {
+    width:100%;
+    background:#e8342a;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+.checkout-btn:hover {
+    background:#c92920;
+}
+
+.wishlist-drawer{
+    position:fixed;
+    top:0;
+    left:-360px;
+    width:340px;
+    height:100%;
+    background:#fff;
+    z-index:201;
+    box-shadow:4px 0 20px rgba(0,0,0,0.2);
+    display:flex;
+    flex-direction: column;
+    transition: left 0.3s ease;
 
 }
+
+
+.wishlist-drawer.open {left:0;}
+
+.wishlist-items{flex:1;
+overflow-y:auto;
+padding:10px 20px;
+}
+
+.wishlist-item {display:flex;
+align-items:center;
+gap:12px 0;
+border-bottom:1px solid #f0f0ff;}
+
+.wishlist-item-swatch {width:46px;
+height:46px;
+border-radius:8px;
+flex-shrink:0;
+background-size:contain;
+background-repeat:no-repeat;
+background-position:center;
+background-color: white;
+border:1px solid #ddd;
+}
+
+.wishlist-item-info{
+   flex:1;
+}
+.wishlist-item-info h4{ margin:0 0 4px;
+    font-size:14px;
+}
+.wishlist-empty{text-align:center;
+    color:#999;
+    padding:40px 0;
+}
+
+
+.confirm-overlay{
+    position: fixed;
+    inset:0;
+    background:rgba(0,0,0,0.5);
+    z-index:300;
+    display:none;
+    align-items:center;
+    justify-content:center;
+}
+
+
+.confirm-overlay.open{display:flex;}
+.confirm-box{background:#fff;border-radius:16px;padding:40px;text-align:center;max-width:320px;}
+.confirm-box .checkmark{font-size:48px;color:#4caf50;margin-bottom:10px;}
+.confirm-box h3{margin:0 0 8px;}
+.confirm-box p{color:#666;margin:0 0 20px;font-size:14px;}
+.confirm-box button {background:#222;color:#fff;border:none;padding:10px 26px;border-radius:8px;cursor:pointer;}
+
+
+
+
+
+
