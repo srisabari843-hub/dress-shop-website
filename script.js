@@ -229,12 +229,12 @@ const cartOverlay=document.getElementById('cartOverlay');
 
 
 function openCart(){
-    cartDrawerdo.classList.add('open');
+     cartDrawer.classList.add('open');
     cartOverlay.classList.add('open');
 }
 
 function closeCartFn(){
-    cartDrawerdo.classList.remove('open');
+     cartDrawer.classList.remove('open');
     cartOverlay.classList.remove('open');
 }
 
