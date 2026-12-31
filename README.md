@@ -1,29 +1,60 @@
-Fresh Fashion
- A simple dress shop website i built to practise html,css,js, it has a welcome/login screen,a product catalog with search and filters,a shopping cart , and a wishlist.
 
- what it does
-     =>welcome screen-visitors type  their name before entering the shop.Shows an error message if you try to continue without typing the shop.
-     =>product catalog-dresses are rendered dynamically from JS array.with category filters (All/Casual/Formal/Summer) and sort dropdown (price low-high,high-low,name A-Z).
-     =>search bar-filters dresses lives as you type.
-     =>Shopping cart-add dress to your cart,adjust quantities,remove items,and see running total,Open as a slide-in drawer.
-     =>wishlist -tap the heart icon on any dress to save it for later,also opens as its own drawer.
-     =>checkout-clicking checkout clears thecart and shows a confirmation popup.
-     Newsletter signup-just a front-end from for now,shows athank you message on submit.
+# Fresh Fashion – Dress Shop Website
 
+A responsive online dress shopping website built using **HTML, CSS, and Vanilla JavaScript**. It provides a simple shopping experience with product browsing, cart management, and wishlist functionality.
 
-Files 
-    index.html
-    style.css
-    script.js
-    IMages2
+##  Live Demo
 
-Setting it up
-  Download all three files into same folder.
-  create imahes2 folder and drop your dress images to this folder.
-  open index.html in your browser to  see the result of website.
+[View Fresh Fashion Website](https://srisabari843-hub.github.io/dress-shop-website/)
 
-Known limitations
-   the cart and wishlist dont persisit - refereshing the page clears everything.
-   Checkout doesnot process any realt payment.
+##  Features
 
-   
+- **Welcome Page:** Enter your name to start shopping.
+- **Product Collection:** Browse available dresses.
+- **Category Filter:** Filter products by category.
+- **Search:** Find products easily.
+- **Sorting:** Sort products based on available options.
+- **Shopping Cart:** Add, remove, and update product quantities.
+- **Wishlist:** Save your favourite products.
+- **Checkout:** View an order confirmation popup.
+- **Newsletter:** Frontend newsletter subscription form.
+- **Responsive Design:** User-friendly layout across screen sizes.
+
+##  Screenshots
+
+### Home Page
+![Home Page](IMages2/Home-page.png)
+
+### Shopping Page
+![Shopping Page](IMages2/shopping.png)
+
+### Shopping Cart
+![Shopping Cart](IMages2/cart.png)
+
+##  Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript (Vanilla JS)
+
+##  How to Run
+1. Clone the repository.
+2. Open the project folder.
+3. Open `index.html` in your browser.
+
+## Limitations
+- Cart and wishlist data are not permanently stored.
+- Checkout is a demo and does not process real payments.
+- Newsletter form does not connect to a backend service.
+
+##  Future Improvements
+- Add user authentication.
+- Store cart and wishlist data using LocalStorage.
+- Integrate a real payment gateway.
+- Add backend support for orders and newsletter subscriptions.
+
+##  Author
+
+**SriSabari**
+
+[GitHub Profile](https://github.com/srisabari843-hub)
